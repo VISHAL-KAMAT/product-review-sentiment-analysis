@@ -1,0 +1,12 @@
+aspect,mentions,reviews,mean_score,pct_pos,pct_neg,net_sentiment,mention_share,pain_index
+Build & Durability,20460,15152,0.14,50.37,38.27,12.1,15.14,5.79
+Battery & Charging,22059,10580,0.26,58.64,25.61,33.03,16.32,4.18
+Design & Ease of Use,31276,20709,0.48,72.47,15.61,56.86,23.14,3.61
+Screen & Display,12103,7551,0.1,45.32,36.51,8.81,8.95,3.27
+Fit & Compatibility,13533,10280,0.28,59.65,28.18,31.48,10.01,2.82
+Price & Value,11224,9135,0.31,63.68,28.2,35.48,8.3,2.34
+Customer Service & Returns,5055,3970,-0.14,33.23,52.05,-18.81,3.74,1.95
+Camera & Photos,7275,5435,0.21,53.59,27.73,25.87,5.38,1.49
+Performance & Speed,6971,5306,0.31,60.84,23.86,36.98,5.16,1.23
+Delivery & Packaging,4065,3359,0.15,50.82,33.8,17.02,3.01,1.02
+Sound & Calls,1136,895,-0.06,32.66,46.21,-13.56,0.84,0.39
